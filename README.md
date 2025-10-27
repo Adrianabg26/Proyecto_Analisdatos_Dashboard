@@ -10,8 +10,11 @@ Este proyecto analiza el uso de inteligencia artificial en contextos académicos
 Proyecto - DataProject Dashboard & Análisis de Datos /
 
 ai_assistant_usage_student_life.csv	Dataset original
+
 AI_Assistant_Dashboard.xlsx	Archivo principal con limpieza, análisis y dashboard
+
 AI Assistant Usage in Student Life.pdf	Documento explicativo con resultados clave
+
 README.md	Este archivo, con contexto y guía del proyecto
 
 # Transformación y limpieza de datos
