@@ -27,22 +27,33 @@ Para garantizar un análisis correcto y homogéneo de los datos, se aplicaron la
 
 # Análisis descriptivo realizado
 •	Promedios de duración por nivel educativo y disciplina.
+
 •	Satisfacción media por tipo de resultado (FinalOutcome).
+
 •	Relación entre número de prompts y éxito de la sesión.
+
 •	Asociación entre satisfacción y reutilización del asistente.
 
 # Elementos del Dashboard
 El dashboard en Excel contiene:
+
 •	KPIs generales (Duración promedio, satisfacción, tareas completadas, reutilización).
+
 •	Gráficos de barras que nos ayudan a ver la distribución por disciplinas, nivel de estudios, tareas y nivel de asistencia,. Gráfico de anillos para el resultado final de la tarea, y tabla que relaciona estos resultados con el número de prompts.
+
 •	Segmentadores por meses, nivel de estudiante y tarea.
+
 •	Gráfico de tendencias: evolución mensual del uso.
 ________________________________________
 # Conclusiones
 •	Las sesiones más exitosas tienden a tener menos de 10 prompts.
+
 •	Los estudiantes utilizan la IA, principalmente, para redacción y apoyo académico.
+
 •	No siempre más duración implica mejor resultado.
+
 •	El nivel académico y la disciplina influyen en la forma en que se utiliza la IA.
+
 •   La satisfacción no es un factor determinante en el rehúso, por ejemplo, algunos estudiantes que abandonaron la tarea, repitieron.
 ________________________________________
 # Fuentes
